@@ -11,3 +11,7 @@ Install the required libraries:
 Run the script:
 
     python3 capstone_accounting.py
+
+## AI Disclosure
+
+ChatGPT was used for help with Python syntax and debugging
