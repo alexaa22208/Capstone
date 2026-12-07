@@ -11,7 +11,7 @@ Business Questions:
 2. Are there certain departments that tend to have higher invoice amounts than others?
 3. Do invoices with different payment terms take different amounts of time to get paid?
 
-AI Disclosure: ChatGPT was used for help with with Python syntax and debugging
+AI Disclosure: ChatGPT was used for help with Python syntax and debugging
 """
 
 # M13- Dataset chosen & inspected
@@ -37,7 +37,7 @@ import seaborn as sns
 # --- 1. LOAD ---
 
 # Load the accounting dataset
-DATA_FILE = "Data/capstone_accounting.csv"
+DATA_FILE = "data/capstone_accounting.csv"
 df = pd.read_csv(DATA_FILE)
 
 print("Raw dataset shape:")
@@ -235,6 +235,6 @@ plt.close()
 # --- 8. SAVE CLEAN DATA ---
 
 # Save the cleaned accounting dataset
-df.to_csv("Data/clean_accounting.csv", index=False)
+df.to_csv("data/clean_accounting.csv", index=False)
 
 print("\nCleaned accounting dataset saved successfully.")
